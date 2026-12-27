@@ -1,0 +1,26 @@
+{
+  "dataset": "36 synthetic incidents, 6 self-authored runbooks; rag_logs has the same logs as the agent; not an enterprise benchmark",
+  "results": [
+    {
+      "method": "rag",
+      "n": 36,
+      "accuracy": 0.3055555555555556,
+      "evidence_verified": 0.0,
+      "mean_latency_ms": 0.047
+    },
+    {
+      "method": "rag_logs",
+      "n": 36,
+      "accuracy": 0.2777777777777778,
+      "evidence_verified": 0.0,
+      "mean_latency_ms": 0.049
+    },
+    {
+      "method": "agent",
+      "n": 36,
+      "accuracy": 1.0,
+      "evidence_verified": 1.0,
+      "mean_latency_ms": 0.032
+    }
+  ]
+}

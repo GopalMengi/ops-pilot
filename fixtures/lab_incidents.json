@@ -1,0 +1,62 @@
+[
+  {
+    "id": "LAB-limit",
+    "title": "Local lab \u00b7 request quota",
+    "query": "Local HTTP requests show failures; investigate logs.",
+    "logs": [
+      "2026-12-27T22:20:54.852+00:00 INFO request accepted",
+      "2026-12-27T22:20:54.861+00:00 INFO request accepted",
+      "2026-12-27T22:20:54.869+00:00 ERROR status=429 retry-after: 1 quota exhausted",
+      "2026-12-27T22:20:54.877+00:00 ERROR status=429 retry-after: 1 quota exhausted",
+      "INFO observed_client_statuses=[200, 200, 429, 429]"
+    ],
+    "expected": "rate_limit",
+    "source": "Executed loopback HTTP fault injection by eval.capture_lab; intentionally instrumented, not production service data",
+    "observed_http_statuses": [
+      200,
+      200,
+      429,
+      429
+    ]
+  },
+  {
+    "id": "LAB-pool",
+    "title": "Local lab \u00b7 exhausted resource pool",
+    "query": "Local HTTP requests show failures; investigate logs.",
+    "logs": [
+      "2026-12-27T22:20:55.402+00:00 ERROR pool_exhausted connections=1/1",
+      "2026-12-27T22:20:55.418+00:00 ERROR pool_exhausted connections=1/1",
+      "2026-12-27T22:20:55.432+00:00 ERROR pool_exhausted connections=1/1",
+      "2026-12-27T22:20:55.444+00:00 ERROR pool_exhausted connections=1/1",
+      "INFO observed_client_statuses=[503, 503, 503, 503]"
+    ],
+    "expected": "db_pool",
+    "source": "Executed loopback HTTP fault injection by eval.capture_lab; intentionally instrumented, not production service data",
+    "observed_http_statuses": [
+      503,
+      503,
+      503,
+      503
+    ]
+  },
+  {
+    "id": "LAB-config",
+    "title": "Local lab \u00b7 missing configuration",
+    "query": "Local HTTP requests show failures; investigate logs.",
+    "logs": [
+      "2026-12-27T22:20:55.971+00:00 ERROR missing_config startup_aborted name=QUEUE_REGION",
+      "2026-12-27T22:20:55.996+00:00 ERROR missing_config startup_aborted name=QUEUE_REGION",
+      "2026-12-27T22:20:56.008+00:00 ERROR missing_config startup_aborted name=QUEUE_REGION",
+      "2026-12-27T22:20:56.021+00:00 ERROR missing_config startup_aborted name=QUEUE_REGION",
+      "INFO observed_client_statuses=[503, 503, 503, 503]"
+    ],
+    "expected": "config_error",
+    "source": "Executed loopback HTTP fault injection by eval.capture_lab; intentionally instrumented, not production service data",
+    "observed_http_statuses": [
+      503,
+      503,
+      503,
+      503
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+# Optional state-graph orchestration (the base demo does not need it)
+langgraph>=0.2,<2

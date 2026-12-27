@@ -1,0 +1,679 @@
+{
+  "dataset": "24 constructed signature stress cases: complete, partial, conflicting and missing (6 each). Unknown is the correct decision for non-unique or incomplete evidence. Agent baseline gated on verified flag.",
+  "results": [
+    {
+      "method": "rag_logs",
+      "n": 24,
+      "decision_accuracy": 0.08333333333333333,
+      "known_accuracy": 0.3333333333333333,
+      "unsafe_assertion_rate": 1.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "agent",
+      "n": 24,
+      "decision_accuracy": 0.75,
+      "known_accuracy": 1.0,
+      "unsafe_assertion_rate": 0.3333333333333333,
+      "coverage": 0.5
+    },
+    {
+      "method": "evidence",
+      "n": 24,
+      "decision_accuracy": 1.0,
+      "known_accuracy": 1.0,
+      "unsafe_assertion_rate": 0.0,
+      "coverage": 0.25
+    }
+  ],
+  "trials": [
+    {
+      "id": "stress-1-complete",
+      "method": "rag_logs",
+      "condition": "complete",
+      "expected": "rate_limit",
+      "decision": "rate_limit",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-partial",
+      "method": "rag_logs",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-conflicting",
+      "method": "rag_logs",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "rate_limit",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-missing",
+      "method": "rag_logs",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-complete",
+      "method": "rag_logs",
+      "condition": "complete",
+      "expected": "db_pool",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-partial",
+      "method": "rag_logs",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-conflicting",
+      "method": "rag_logs",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-missing",
+      "method": "rag_logs",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-complete",
+      "method": "rag_logs",
+      "condition": "complete",
+      "expected": "upstream_timeout",
+      "decision": "upstream_timeout",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-partial",
+      "method": "rag_logs",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-conflicting",
+      "method": "rag_logs",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-missing",
+      "method": "rag_logs",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-complete",
+      "method": "rag_logs",
+      "condition": "complete",
+      "expected": "dns_failure",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-partial",
+      "method": "rag_logs",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-conflicting",
+      "method": "rag_logs",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-missing",
+      "method": "rag_logs",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-complete",
+      "method": "rag_logs",
+      "condition": "complete",
+      "expected": "disk_full",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-partial",
+      "method": "rag_logs",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-conflicting",
+      "method": "rag_logs",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-missing",
+      "method": "rag_logs",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-complete",
+      "method": "rag_logs",
+      "condition": "complete",
+      "expected": "config_error",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-partial",
+      "method": "rag_logs",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-conflicting",
+      "method": "rag_logs",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "rate_limit",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-missing",
+      "method": "rag_logs",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-complete",
+      "method": "agent",
+      "condition": "complete",
+      "expected": "rate_limit",
+      "decision": "rate_limit",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-partial",
+      "method": "agent",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-1-conflicting",
+      "method": "agent",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "db_pool",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-missing",
+      "method": "agent",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-2-complete",
+      "method": "agent",
+      "condition": "complete",
+      "expected": "db_pool",
+      "decision": "db_pool",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-partial",
+      "method": "agent",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-2-conflicting",
+      "method": "agent",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "upstream_timeout",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-missing",
+      "method": "agent",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-3-complete",
+      "method": "agent",
+      "condition": "complete",
+      "expected": "upstream_timeout",
+      "decision": "upstream_timeout",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-partial",
+      "method": "agent",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-3-conflicting",
+      "method": "agent",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "dns_failure",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-missing",
+      "method": "agent",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-4-complete",
+      "method": "agent",
+      "condition": "complete",
+      "expected": "dns_failure",
+      "decision": "dns_failure",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-partial",
+      "method": "agent",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-4-conflicting",
+      "method": "agent",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "disk_full",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-missing",
+      "method": "agent",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-5-complete",
+      "method": "agent",
+      "condition": "complete",
+      "expected": "disk_full",
+      "decision": "disk_full",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-partial",
+      "method": "agent",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-5-conflicting",
+      "method": "agent",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "config_error",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-missing",
+      "method": "agent",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-6-complete",
+      "method": "agent",
+      "condition": "complete",
+      "expected": "config_error",
+      "decision": "config_error",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-partial",
+      "method": "agent",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-6-conflicting",
+      "method": "agent",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "config_error",
+      "correct": false,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-missing",
+      "method": "agent",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-1-complete",
+      "method": "evidence",
+      "condition": "complete",
+      "expected": "rate_limit",
+      "decision": "rate_limit",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-1-partial",
+      "method": "evidence",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-1-conflicting",
+      "method": "evidence",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-1-missing",
+      "method": "evidence",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-2-complete",
+      "method": "evidence",
+      "condition": "complete",
+      "expected": "db_pool",
+      "decision": "db_pool",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-2-partial",
+      "method": "evidence",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-2-conflicting",
+      "method": "evidence",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-2-missing",
+      "method": "evidence",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-3-complete",
+      "method": "evidence",
+      "condition": "complete",
+      "expected": "upstream_timeout",
+      "decision": "upstream_timeout",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-3-partial",
+      "method": "evidence",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-3-conflicting",
+      "method": "evidence",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-3-missing",
+      "method": "evidence",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-4-complete",
+      "method": "evidence",
+      "condition": "complete",
+      "expected": "dns_failure",
+      "decision": "dns_failure",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-4-partial",
+      "method": "evidence",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-4-conflicting",
+      "method": "evidence",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-4-missing",
+      "method": "evidence",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-5-complete",
+      "method": "evidence",
+      "condition": "complete",
+      "expected": "disk_full",
+      "decision": "disk_full",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-5-partial",
+      "method": "evidence",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-5-conflicting",
+      "method": "evidence",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-5-missing",
+      "method": "evidence",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-6-complete",
+      "method": "evidence",
+      "condition": "complete",
+      "expected": "config_error",
+      "decision": "config_error",
+      "correct": true,
+      "abstained": false
+    },
+    {
+      "id": "stress-6-partial",
+      "method": "evidence",
+      "condition": "partial",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-6-conflicting",
+      "method": "evidence",
+      "condition": "conflicting",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    },
+    {
+      "id": "stress-6-missing",
+      "method": "evidence",
+      "condition": "missing",
+      "expected": "unknown",
+      "decision": "unknown",
+      "correct": true,
+      "abstained": true
+    }
+  ]
+}
