@@ -1,5 +1,14 @@
 # OpsPilot — Enterprise Incident Agent
 
+<!-- live-demo-start -->
+[![Live Demo](https://img.shields.io/badge/Live-Demo-16a34a?style=for-the-badge)](https://gopal-ops-pilot.onrender.com)
+
+**Interactive application:** [OpsPilot](https://gopal-ops-pilot.onrender.com)
+
+The hosted demo may take a moment to wake up after inactivity.
+<!-- live-demo-end -->
+
+
 **Version 0.3 update.** V3 adds loopback HTTP fault captures (eval.capture_lab), complete/partial/conflicting evidence stress tests, line-linked evidence and abstention. Default UI runs the evidence gate; legacy API default remains the original agent. See the parent PORTFOLIO_V3_UPGRADE.md for the latest commands and methodology. The original V2 descriptions below describe the retained baseline; not all optional extensions are executed.
 
 **Runnable independent portfolio MVP · version 0.2**. The baseline uses CPU and original synthetic data. No company/thesis data, no API key or external downloads are needed for the tested default mode.
